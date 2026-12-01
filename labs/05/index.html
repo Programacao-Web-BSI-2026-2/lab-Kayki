@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Kayki Santana Guimarães">
+    <meta name="description" content="Portal acadêmico com informações sobre horários das aulas, recursos necessários, apresentação da disciplina e localização do IFF.">
+    <meta name="keywords" content="portal acadêmico, IFF, horários acadêmicos, aulas">
+    <meta name="robots" content="index, follow">
+   
+    <title>Portal Acadêmico | Grade Horária e Recursos do Módulo</title>
+</head>
+
+<body>
+
+    <section class="bloco-cronograma">
+
+        <h2 class="titulo-seccao">Horários acadêmicos</h2>
+
+        <table border="1">
+            <caption>Grade horária das aulas do módulo</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Aula</th>
+                    <th scope="col">Horário</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <th scope="row">Estruturação Multimídia</th>
+                    <td>19:00 - 20:30</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>Recursos necessários:</p>
+
+        <ul>
+            <li>Computador com IDE configurada</li>
+            <li>Arquivos de legenda (.vtt) prontos</li>
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <section class="bloco-video">
+
+        <h2>Apresentação da Disciplina</h2>
+
+        <video controls width="640">
+            <source src="apresentacao.mp4" type="video/mp4">
+
+            <track
+                kind="captions"
+                src="legenda.vtt"
+                srclang="pt-BR"
+                label="Português"
+                default
+            >
+
+            Seu navegador não suporta a reprodução de vídeos.
+        </video>
+
+    </section>
+
+    <section class="bloco-mapa">
+
+        <h2>Localização do Campus IFF</h2>
+
+        <iframe
+            src="https://mapas.iff.edu.br"
+            title="Mapa de localização do IFF"
+            sandbox="allow-scripts allow-same-origin"
+            loading="lazy"
+            width="600"
+            height="450">
+        </iframe>
+
+    </section>
+
+</body>
+</html>
