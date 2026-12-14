@@ -1,0 +1,1 @@
+A API utilizada é https://jsonplaceholder.typicode.com/posts, portanto, quando carregada, a lista de itens recebe os 5 primeiros itens da API em um total de 100 iniciais. Se isso incomodar, basta apertar o botão "Limpar tudo" e iniciar as inserções desejadas.
